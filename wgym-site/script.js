@@ -159,10 +159,10 @@ const CONFIG = {
       }
       const bmi = w / Math.pow(h / 100, 2);
       let label, color;
-      if (bmi < 18.5) { label = "Zayıf"; color = "#4fa3ff"; }
-      else if (bmi < 25) { label = "Normal kilolu"; color = "#3ecf8e"; }
-      else if (bmi < 30) { label = "Fazla kilolu"; color = "#ffb020"; }
-      else { label = "Obez"; color = "#ff4d2e"; }
+      if (bmi < 18.5) { label = "Zayıf"; color = "#fff"; }
+      else if (bmi < 25) { label = "Normal kilolu"; color = "#fff"; }
+      else if (bmi < 30) { label = "Fazla kilolu"; color = "#fff"; }
+      else { label = "Obez"; color = "#fff"; }
       valueEl.textContent = bmi.toFixed(1).replace(".", ",");
       valueEl.style.color = color;
       labelEl.textContent = label;
