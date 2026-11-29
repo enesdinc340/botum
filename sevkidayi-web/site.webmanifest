@@ -1,0 +1,9 @@
+{
+  "name": "Şevki Dayı'nın Yeri — Meşhur Çarşamba Köftecisi",
+  "short_name": "Şevki Dayı",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#110e0c",
+  "theme_color": "#110e0c",
+  "icons": [{ "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
